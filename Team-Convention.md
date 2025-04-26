@@ -70,30 +70,34 @@ Closes #{이슈번호}
 
 ```
 └── src
-    ├── apis
     ├── app
-    │   ├── api
-    │   └── home
-    │       ├── _components (페이지내에서만 사용되는 컴포넌트)
-    │       ├── _utils
-    │       └── _hooks
+    │   ├── (auth)/ # 로그인/회원가입등 관련된 라우트그룹
+    │   ├── (goal)/ # 목표설정에 필요한 라우트 그룹
+    │   ├── (mypage)/ # 마이페이지 관련 라우트 그룹
+    │   ├── api/ #API 라우트
+    │   ├── error.tsx # 전역 에러페이지
+    │   ├── favicon.ico
+    │   ├── layout.tsx
+    │   ├── loading.tsx # 전역 로딩페이지
+    │   └── page.tsx # 홈페이지
     ├── assets
     ├── components
-    │   ├── common - 공통 컴포넌트
+    │   ├── common - # 공통 컴포넌트
     │   │   └── button
     │   │       ├── button.module.scss
     │   │       ├── button.stories.tsx
     │   │       └── index.tsx
-    │   └── layout
-    ├── constants
-    ├── contexts
-    ├── hooks
+│   │   ├── features/  # 특정 기능 관련 컴포넌트
+    │   └── layout/ # 레이아웃관련 컴포넌트
+    ├── hooks # 커스텀 훅
+    ├── lib
+    │   ├──constants/
+    │   └── utils/
     ├── queries
     ├── stores
     ├── stories
-    ├── styles
-    ├── types
-    └── utils
+    ├── styles # 전역 스타일
+    └──types # 타입 정의
 ```
 
 ## 코드 스타일
