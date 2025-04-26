@@ -87,7 +87,7 @@ Closes #{이슈번호}
     │   │       ├── button.module.scss
     │   │       ├── button.stories.tsx
     │   │       └── index.tsx
-│   │   ├── features/  # 특정 기능 관련 컴포넌트
+    │   ├── features/  # 특정 기능 관련 컴포넌트
     │   └── layout/ # 레이아웃관련 컴포넌트
     ├── hooks # 커스텀 훅
     ├── lib
