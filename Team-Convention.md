@@ -81,6 +81,12 @@ Closes #{이슈번호}
     │   ├── loading.tsx # 전역 로딩페이지
     │   └── page.tsx # 홈페이지
     ├── assets
+    │   ├── logo - # logo 이미지
+    │   ├── icons 
+    │   │       ├── common - # 공통 아이콘
+    │   │       └── (...) - # 페이지별, 기능별 아이콘 
+    │   ├── character - # 캐릭터 이미지들
+    │   └── (...) -  # 페이지별 이미지들
     ├── components
     │   ├── common - # 공통 컴포넌트
     │   │   └── button
@@ -154,7 +160,8 @@ function MyComponent() {
 ## CSS 스타일링
 
 ### 단위 사용
-- rem 단위로 통일
+- rem 단위로 통일 
+global 스타일 파일에서 `font-size: 62.5%;`  로 적용합니다. (1rem = 10px = 62.5%)
 
 ### CSS 클래스명 규칙
 - **BEM(Block Element Modifier)** 방식 사용
